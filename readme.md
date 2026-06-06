@@ -11,6 +11,7 @@ A command-line implementation of the classic hand game where the player competes
 - **Win Tracking:** Keeps a running count of both player and computer wins across the session and displays the final tally on exit.
 - **Graceful Quit:** The player can type `Q` at any point to end the session and see their overall results.
 - **Input Handling:** Ignores unrecognized inputs and re-prompts the player without interrupting the game flow.
+- **Draw Detection:** Recognizes tied rounds and announces them without awarding a win to either side.
 
 ---
 
@@ -37,7 +38,6 @@ A command-line implementation of the classic hand game where the player competes
 
 ## Future Improvements
 
-- **Draw Detection:** Currently ties are counted as computer wins — adding proper draw logic would make scoring accurate.
 - **Score Display Per Round:** Show a running scoreboard after each round so the player always knows where they stand.
 - **Lizard & Spock Expansion:** Extend the game to the five-option variant for added complexity and variety.
 - **Replay Confirmation:** Add a cleaner exit flow that summarizes the session before asking if the player wants to play again.
